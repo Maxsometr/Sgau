@@ -17,7 +17,7 @@ private:
 public:
     unsigned int GetDamage() { return damage; }
     unsigned int GetHealth() { return health; }        // геттер
-    void SetHealth(unsigned int health) { this->health = health; } // сеттер
+    void SetHealth(unsigned int health) { this->health = health; } /// сеттер
 
     virtual void GetInfo()
     {
